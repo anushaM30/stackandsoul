@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MFD Corner · Stack &amp; Soul</title>
+<meta name="description" content="Calm, step-by-step help to organise your money and start investing at your own pace. Anusha — AMFI-registered Mutual Fund Distributor.">
+<!--
+  ============================================================
+  EDIT THESE THREE THINGS BEFORE GOING LIVE (search for them):
+  1. 919663801986   -> your WhatsApp number, country code first, no + or spaces
+  2. Booking: Calendly (calendly.com/anusham/heart2heart) embedded in #book section
+  3. ARN-360565     -> your ARN
+  Optional: replace the "A" circle with <img src="anusha.jpg" alt="Anusha">
+  ============================================================
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FBF7F0; --card:#FFFFFF; --ink:#22303A; --muted:#5E6B73;
+    --teal:#1F5C5A; --teal-dark:#174645; --saffron:#D98E2B; --line:#E9E1D3;
+    --wa:#1E8E4E;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:17px}
+  .wrap{max-width:720px;margin:0 auto;padding:0 22px}
+  h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.25;color:var(--teal-dark)}
+  h2{font-size:1.6rem;margin-bottom:14px}
+  h3{font-size:1.1rem;margin-bottom:6px}
+  p{margin-bottom:12px}
+  a{color:var(--teal)}
+
+  header{padding:18px 0;border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,serif;font-weight:600;color:var(--teal-dark);font-size:1.05rem;text-decoration:none}
+  .brand span{color:var(--saffron)}
+  .tag{font-size:.8rem;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+
+  .hero{padding:48px 0 36px;text-align:center}
+  .avatar{width:112px;height:112px;border-radius:50%;margin:0 auto 20px;background:linear-gradient(135deg,var(--teal),#2E7D7A);
+    color:#fff;font-family:Fraunces,serif;font-size:2.8rem;display:flex;align-items:center;justify-content:center;
+    border:4px solid #fff;box-shadow:0 4px 18px rgba(31,92,90,.18);overflow:hidden}
+  .avatar img{width:100%;height:100%;object-fit:cover}
+  .hero h1{font-size:2.1rem;margin-bottom:12px}
+  .hero .lead{font-size:1.15rem;color:var(--muted);max-width:520px;margin:0 auto 26px}
+
+  .ctas{display:flex;flex-direction:column;gap:12px;max-width:360px;margin:0 auto}
+  .btn{display:flex;align-items:center;justify-content:center;gap:10px;padding:15px 20px;border-radius:12px;
+    font-weight:600;font-size:1.02rem;text-decoration:none;transition:transform .1s ease, box-shadow .2s ease}
+  .btn:active{transform:scale(.98)}
+  .btn-primary{background:var(--teal);color:#fff;box-shadow:0 3px 12px rgba(31,92,90,.25)}
+  .btn-primary:hover{background:var(--teal-dark)}
+  .btn-wa{background:#fff;color:var(--wa);border:2px solid var(--wa)}
+  .btn-wa:hover{background:#F1FAF4}
+  .btn svg{width:20px;height:20px;flex-shrink:0}
+  .note{font-size:.88rem;color:var(--muted);margin-top:12px}
+
+  section{padding:40px 0;border-top:1px solid var(--line)}
+  .story p{font-size:1.05rem}
+
+  .grid{display:grid;grid-template-columns:1fr;gap:14px;margin-top:8px}
+  @media(min-width:600px){.grid{grid-template-columns:1fr 1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .card .ico{font-size:1.5rem;margin-bottom:6px}
+  .card p{font-size:.97rem;color:var(--muted);margin:0}
+
+  .steps{counter-reset:s;list-style:none;margin-top:8px}
+  .steps li{position:relative;padding:0 0 22px 56px}
+  .steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:38px;height:38px;border-radius:50%;
+    background:var(--saffron);color:#fff;font-weight:600;display:flex;align-items:center;justify-content:center}
+  .steps li p{color:var(--muted);margin:0;font-size:.97rem}
+
+  .promise{background:#F3EEE3;border-radius:14px;padding:22px 24px}
+  .promise ul{list-style:none}
+  .promise li{padding:6px 0 6px 28px;position:relative}
+  .promise li::before{content:"✕";position:absolute;left:0;color:var(--saffron);font-weight:600}
+
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:10px}
+  summary{font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--teal);font-size:1.3rem;line-height:1}
+  details[open] summary::after{content:"–"}
+  details p{margin:10px 0 0;color:var(--muted);font-size:.97rem}
+
+  .final{text-align:center}
+  .final p{color:var(--muted)}
+  .booking{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:18px 0 8px}
+  .booking iframe{display:block;width:100%;height:720px;border:0}
+  @media(max-width:600px){.booking iframe{height:1000px}}
+
+  footer{padding:30px 0 40px;border-top:1px solid var(--line);font-size:.82rem;color:var(--muted)}
+  footer p{margin-bottom:8px}
+  footer strong{color:var(--ink)}
+  .disc{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:12px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="/">Stack <span>&amp;</span> Soul</a>
+    <span class="tag">MFD Corner</span>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="avatar">A</div>
+    <h1>Namaste, Jai Gurudev! 🙏<br>I'm Anusha.</h1>
+    <p class="lead">I help people organise their money calmly, step by step, at their own pace. No jargon, no pressure.</p>
+    <div class="ctas">
+      <a class="btn btn-primary" href="#book">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        Book a 30-minute call
+      </a>
+      <a class="btn btn-wa" href="https://wa.me/919663801986?text=Namaste%20Anusha%2C%20I%20was%20referred%20to%20you%20and%20would%20like%20to%20talk%20about%20organising%20my%20money." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>
+        Or just WhatsApp me
+      </a>
+    </div>
+    <p class="note">Prefer a simple message? WhatsApp is perfectly fine.</p>
+  </div>
+
+  <!-- STORY -->
+  <section class="story">
+    <h2>Why I do this</h2>
+    <p>I've spent over 20 years in technology, and today I lead an engineering team. Along the way I saw how many good, hard-working people never got simple, honest help with money: where to keep it, how to protect it, how to make it grow.</p>
+    <p>I became a Mutual Fund Distributor so that people in our community have someone they can trust to sit with them, explain things patiently, and help them take the next right step.</p>
+  </section>
+
+  <!-- HELP -->
+  <section>
+    <h2>How I can help</h2>
+    <div class="grid">
+      <div class="card"><div class="ico">🗂️</div><h3>Get organised</h3><p>See clearly where your money is today: bank, savings, loans, policies. Clarity is the first step.</p></div>
+      <div class="card"><div class="ico">🛡️</div><h3>Build a safety net</h3><p>Set aside an emergency fund and check your insurance before thinking about investing.</p></div>
+      <div class="card"><div class="ico">🌱</div><h3>Start small</h3><p>Begin investing with an amount you're comfortable with, and grow it slowly over time.</p></div>
+      <div class="card"><div class="ico">🎯</div><h3>Plan for what matters</h3><p>Children's education, a home, retirement. We match your money to your life goals.</p></div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section>
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><h3>We talk</h3><p>A relaxed 30-minute conversation about your situation and what's on your mind.</p></li>
+      <li><h3>We organise</h3><p>We sort out the basics first. Sometimes the right answer is "not yet", and that's okay.</p></li>
+      <li><h3>You invest when you're ready</h3><p>Paperwork is all online. I'll hold your hand through KYC and every step after.</p></li>
+    </ol>
+  </section>
+
+  <!-- PROMISE -->
+  <section>
+    <h2>What I will never do</h2>
+    <div class="promise">
+      <ul>
+        <li>Promise you returns or "guaranteed" gains</li>
+        <li>Push you into something you don't understand</li>
+        <li>Rush you to decide</li>
+        <li>Ask you to send money to me. Your money always goes directly from your bank to the fund house</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section>
+    <h2>Common questions</h2>
+    <details>
+      <summary>I don't know anything about finance. Is that okay?</summary>
+      <p>Completely. Most people I help are starting from zero. I'll explain everything in simple language, and you can ask the same question as many times as you like.</p>
+    </details>
+    <details>
+      <summary>Do I have to pay you a fee?</summary>
+      <p>No fee from you. As a Mutual Fund Distributor, I'm paid a commission by the fund houses, which is included in the regular plan's expense ratio. I'll always be open about this and will show you exactly what it is.</p>
+    </details>
+    <details>
+      <summary>Is my money safe with you?</summary>
+      <p>Your money never comes to me. Investments go directly from your bank account to the mutual fund, in your name, and you can see everything yourself at any time.</p>
+    </details>
+    <details>
+      <summary>How much do I need to start?</summary>
+      <p>Much less than most people think. We'll decide together on an amount that fits comfortably in your budget, after your safety net is in place.</p>
+    </details>
+    <details>
+      <summary>Will my details stay private?</summary>
+      <p>Yes. What you share with me stays between us.</p>
+    </details>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final" id="book">
+    <h2>Take the first small step</h2>
+    <p>Pick a time that suits you. One conversation, no pressure, just clarity.</p>
+    <div class="booking">
+      <iframe src="https://calendly.com/anusham/heart2heart?hide_gdpr_banner=1&embed_type=Inline" title="Book a time with Anusha" loading="lazy"></iframe>
+    </div>
+    <p class="note">Trouble seeing the times? <a href="https://calendly.com/anusham/heart2heart" target="_blank" rel="noopener">Open the booking page</a> or simply WhatsApp me.</p>
+    <div class="ctas" style="margin-top:16px">
+      <a class="btn btn-wa" href="https://wa.me/919663801986?text=Namaste%20Anusha%2C%20I%20was%20referred%20to%20you%20and%20would%20like%20to%20talk%20about%20organising%20my%20money." target="_blank" rel="noopener">WhatsApp me</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Anusha</strong> · AMFI-registered Mutual Fund Distributor · ARN-360565</p>
+    <p>I am a Mutual Fund Distributor and not a SEBI-registered Investment Adviser.</p>
+    <div class="disc">Mutual fund investments are subject to market risks. Read all scheme-related documents carefully before investing. Past performance is not indicative of future returns.</div>
+    <p style="margin-top:14px">© Stack &amp; Soul</p>
+  </div>
+</footer>
+
+</body>
+</html>
